@@ -1,0 +1,24 @@
+version: 2
+
+sources:
+  - name: tpch
+    description: "tpch sample data"
+    database: SNOWFLAKE_SAMPLE_DATA
+    schema: TPCH_SF1
+    tables:
+      - name: customer
+        description: "customer master table"
+      - name: lineitem
+        description: "line item"
+      - name: nation
+        description: "nation data"
+      - name: orders
+        description: "orders data"
+      - name: part
+        description: "parts data"
+      - name: partsupp
+        description: "partsupp data"
+      - name: supplier
+        description: "supplier data"
+      - name: region
+        description: "all regions data"
